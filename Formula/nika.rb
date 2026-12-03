@@ -4,26 +4,26 @@
 class Nika < Formula
   desc "Workflow language for AI - audit pipelines before they run, trace after"
   homepage "https://nika.sh"
-  version "0.126.0"
+  version "0.126.1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/nika-open/nika/releases/download/v#{version}/nika-macos-arm64-#{version}.tar.gz"
-      sha256 "ad3a5aaaf34ca59f5e4f4a4b786c06dcb742e65b24f74eed30bdbbcbe78c885c"
+      sha256 "e5f4d4291dd03369e980e183b22a328ba9d5337c37430bff851274a448e1b477"
     else
       url "https://github.com/nika-open/nika/releases/download/v#{version}/nika-macos-x64-#{version}.tar.gz"
-      sha256 "720a7c52a4f974632a5545639bfee56ca252490edbe0e9171133367a510fadb4"
+      sha256 "62bc955ecf962efb606817577169d1af8fe0be2f291427b74ed6b879d3d96913"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/nika-open/nika/releases/download/v#{version}/nika-linux-arm64-#{version}.tar.gz"
-      sha256 "ff3d9dcb1961f7e25773842e6bf843f2bab0479bbcd104a92cd8beed8bf2c4ec"
+      sha256 "6480a504c5e59492500deab1aaacb76b47fb39c6b5885fbbff80f6011212bf09"
     else
       url "https://github.com/nika-open/nika/releases/download/v#{version}/nika-linux-x64-#{version}.tar.gz"
-      sha256 "4f9b65e5aedf0a34201b4fb7afc007e9193ba4ab0d6c25422a9ba01c141732e6"
+      sha256 "ef9d6fcb0da678ffa395b0352f18ac1cf55a8494b526b93e05607d8df551ffd0"
     end
   end
 
