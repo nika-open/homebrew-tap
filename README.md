@@ -49,7 +49,7 @@ anything runs, `nika check` shows what the workflow will do, which models
 and tools it uses, what it is allowed to touch and what it can cost,
 without calling a model. You run it when you decide, with the model you
 choose, local or cloud, and every run leaves a tamper-evident record you
-can verify. One Rust binary, local-first, open source (AGPL-3.0).
+can verify. One Rust binary, local-first, open source (Apache-2.0).
 
 | 1 · Say it | 2 · Check it | 3 · Run it | 4 · Prove it |
 |:---:|:---:|:---:|:---:|
@@ -393,8 +393,9 @@ workflow.
 ## License
 
 The formula and the other files in this repository are under the
-[MIT license](LICENSE). Nika itself, the binary the formula installs, is
-AGPL-3.0-or-later, as the formula declares.
+[MIT license](LICENSE). Nika itself, the binary the formula installs, has its
+own license, which the formula declares. Nika is under Apache-2.0 from 0.127.0;
+earlier versions stay under AGPL-3.0-or-later.
 
 <p align="center">
   <sub>Docs: <a href="https://docs.nika.sh">docs.nika.sh</a> · Security: <a href="SECURITY.md">SECURITY.md</a> · Engine: <a href="https://github.com/nika-open/nika">nika</a> · Issues: <a href="https://github.com/nika-open/nika/issues">engine tracker</a></sub>

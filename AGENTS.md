@@ -15,7 +15,7 @@ The official **Homebrew tap** for [Nika](https://github.com/nika-open/nika)
   0.91.0). `main` in the engine may be on a later `-dev` version; never
   publish that through Homebrew until a matching release tag and assets exist.
 - The language spec lives at `nika-open/nika-spec` (Apache-2.0) ·
-  the engine at `nika-open/nika` (AGPL-3.0-or-later) · docs at
+  the engine at `nika-open/nika` (Apache-2.0) · docs at
   `docs.nika.sh`.
 
 ## Editing rules
