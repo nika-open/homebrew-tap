@@ -394,8 +394,9 @@ workflow.
 
 The formula and the other files in this repository are under the
 [MIT license](LICENSE). Nika itself, the binary the formula installs, has its
-own license, which the formula declares. Nika is under Apache-2.0 from 0.127.0;
-earlier versions stay under AGPL-3.0-or-later.
+own license, which the formula declares: Apache-2.0 for the current release,
+while versions published before the change of license stay under
+AGPL-3.0-or-later.
 
 <p align="center">
   <sub>Docs: <a href="https://docs.nika.sh">docs.nika.sh</a> · Security: <a href="SECURITY.md">SECURITY.md</a> · Engine: <a href="https://github.com/nika-open/nika">nika</a> · Issues: <a href="https://github.com/nika-open/nika/issues">engine tracker</a></sub>
