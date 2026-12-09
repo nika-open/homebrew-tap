@@ -5,7 +5,7 @@ class Nika < Formula
   desc "Workflow language for AI - audit pipelines before they run, trace after"
   homepage "https://nika.sh"
   version "0.127.0"
-  license "AGPL-3.0-or-later"
+  license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
